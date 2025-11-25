@@ -1,0 +1,28 @@
+<div id="<%= dom_id book %>">
+  <div>
+    <h1>
+      <%= book.title %>
+    </h1>
+  </div>
+
+  <div>
+    <strong>Genre:</strong>
+    <%= book.genre.title if book.genre.present? %>
+  </div>
+
+  <div>
+    <strong>Author:</strong>
+    <%= book.author %>
+  </div>
+
+  <div>
+    <strong>Description:</strong>
+    <%= book.description %>
+  </div>
+
+  <div>
+    <strong>Year:</strong>
+    <%= book.year %>
+  </div>
+
+</div>

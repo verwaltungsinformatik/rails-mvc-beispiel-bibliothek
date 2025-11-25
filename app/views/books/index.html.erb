@@ -1,0 +1,20 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Books" %>
+
+<h1>Books</h1>
+<p>Anzahl der Bücher: <%= @books.size %> </p>
+
+<div id="books">
+  <% @books.each do |book| %>
+    <div class="book">
+      <%= link_to book do %>
+        <%= book.title %>
+      <% end %>
+    </div>
+  <% end %>
+</div>
+
+<%= link_to "New book", new_book_path %>
+
+<%= link_to "Bücher", buecher_path %>
